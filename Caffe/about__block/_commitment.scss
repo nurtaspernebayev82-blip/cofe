@@ -1,0 +1,45 @@
+@import '../about__block/mixin';
+
+.commitment {
+  @include duocolor(#fefcf7);
+  padding: 64px 32px;
+  width: 100%;
+
+  &__container {
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 64px;
+  }
+
+
+  &__image {
+    object-fit: cover;
+    margin-left: 100px;
+  }
+
+
+  &__title {
+   @include font__family("Fraunces");
+    font-style: normal;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 48px;
+    @include color(#333d4b);
+
+    margin-bottom: 24px;
+  }
+
+  &__text {
+    @include font__family("Barlow");
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    @include color(#333d4b);
+    mix-blend-mode: normal;
+    opacity: 0.8;
+  }
+}
